@@ -46,3 +46,28 @@ Input: [2, 7, 11, 15]
 Target: 9
 Output: [0, 1]
 ```
+
+## Add Two Numbers
+
+The [Add two numbers.py](Add%20two%20numbers.py) program adds two numbers
+represented by linked lists. Each node contains one digit, with the ones digit
+first. For example, `342` is represented as `2 -> 4 -> 3`.
+
+### How it works
+
+1. `l1` and `l2` are the heads of the two input lists.
+2. The program adds the digits in the current nodes along with any `carry`
+   from the previous addition.
+3. The ones digit of the total is added to the result list, and the tens digit
+   becomes the next `carry`.
+4. It advances through both lists until there are no digits or carry left.
+5. It returns the result list, which also stores its digits in reverse order.
+
+### Example
+
+For `l1 = 2 -> 4 -> 3` and `l2 = 5 -> 6 -> 4`, the numbers are `342` and `465`.
+Their sum is `807`, so the result list is `7 -> 0 -> 8`.
+
+This solution expects `ListNode` to be provided by the environment (as it is
+on coding challenge platforms); the file does not define a standalone
+`ListNode` class or input/output example.
