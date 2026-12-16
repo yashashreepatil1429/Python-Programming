@@ -71,3 +71,32 @@ Their sum is `807`, so the result list is `7 -> 0 -> 8`.
 This solution expects `ListNode` to be provided by the environment (as it is
 on coding challenge platforms); the file does not define a standalone
 `ListNode` class or input/output example.
+
+## Palindrome
+
+The [palindrome.py](palindrome.py) program checks whether an integer reads the
+same forwards and backwards. A palindrome is a value that remains the same
+when its characters are reversed. For example, `121` is a palindrome, while
+`123` is not.
+
+### How it works
+
+1. The `isPalindrome` method converts the input number to a string and stores
+   it in `original`.
+2. It builds `reverse` by adding each character to the beginning of the
+   string. This reverses the characters.
+3. It compares `original` with `reverse`. The method returns `True` if they
+   match, and `False` otherwise.
+4. The example creates a `Solution` object and checks `121`.
+
+Run the program with:
+
+```bash
+python palindrome.py
+```
+
+Output:
+
+```text
+True
+```
