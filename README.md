@@ -1,6 +1,6 @@
 # Python-Programming
 
-## Two Sum
+## Two Sum Program
 
 The [Two_Sum.py](Two_Sum.py) program finds two numbers that add up to the
 target, then shows where they are in the list.
@@ -47,7 +47,7 @@ Target: 9
 Output: [0, 1]
 ```
 
-## Add Two Numbers
+## Add Two Numbers Program
 
 The [Add two numbers.py](Add%20two%20numbers.py) program adds two numbers
 represented by linked lists. Each node contains one digit, with the ones digit
@@ -72,7 +72,7 @@ This solution expects `ListNode` to be provided by the environment (as it is
 on coding challenge platforms); the file does not define a standalone
 `ListNode` class or input/output example.
 
-## Palindrome
+## Palindrome Program
 
 The [palindrome.py](palindrome.py) program checks whether an integer reads the
 same forwards and backwards. A palindrome is a value that remains the same
@@ -99,4 +99,33 @@ Output:
 
 ```text
 True
+```
+
+## Longest Common Prefix Program
+
+The [Longest Common Prefix.py](Longest%20Common%20Prefix.py) program finds the
+longest string that appears at the beginning of every word in a list.
+
+### How it works
+
+1. If the list is empty, the method returns an empty string.
+2. It starts with the first word as the possible `prefix`.
+3. For each remaining word, it checks whether that word starts with the
+   current prefix using `startswith()`.
+4. If it does not, the method removes the last character from the prefix and
+   checks again. If no characters remain, it returns an empty string.
+5. After checking every word, it returns the shared prefix.
+6. The example runs the method with `["flower", "flow", "flight"]` and prints
+   the result.
+
+Run the program with:
+
+```bash
+python "Longest Common Prefix.py"
+```
+
+Output:
+
+```text
+Output: fl
 ```
